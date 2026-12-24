@@ -112,62 +112,42 @@ body[data-theme="sala"] #hk b{color:var(--mute)}
 </div>
 
 <style>
-#adm{position:fixed;inset:0;z-index:40;background:#101010;color:#EDEBE6;display:none;flex-direction:column;font-family:'Inter Tight',system-ui,sans-serif;font-weight:400;font-size:14px;letter-spacing:0}
-#adm.on{display:flex}
-#adm button,#adm select,#adm input,#adm textarea{font:inherit;letter-spacing:0;color:inherit}
-#adm button{background:#232323;border:1px solid #3A3A3A;border-radius:6px;padding:8px 12px;min-height:40px;cursor:pointer}
-#adm button:hover:not(:disabled){border-color:#8A8A8A}
-#adm button:disabled{opacity:.35;cursor:default}
-#adm button.pri{background:#EDEBE6;color:#101010;border-color:#EDEBE6;font-weight:500}
-#adm button.dgr{color:#FF8A80}
-#adm input,#adm select,#adm textarea{background:#181818;border:1px solid #3A3A3A;border-radius:6px;padding:9px 10px;min-height:40px;box-sizing:border-box;width:100%}
-#adh{display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid #2A2A2A;flex:none}
-#adh b{font-weight:600;font-size:16px;margin-right:auto}
-#adlog{flex:none;max-height:120px;overflow:auto;padding:0 16px;color:#A8A4A0;font-size:13px}
-#adlog div{padding:3px 0}
-#adlog .err{color:#FF8A80}
-#adb{flex:1;min-height:0;overflow:auto;display:grid;grid-template-columns:260px 1fr;align-items:start}
-@media (max-width:800px){#adb{grid-template-columns:1fr}}
-.as{padding:16px;display:flex;flex-direction:column;gap:6px;border-right:1px solid #2A2A2A;position:sticky;top:0}
-@media (max-width:800px){.as{position:static;border-right:0;border-bottom:1px solid #2A2A2A}}
-.as>button,.ar>button:first-child{width:100%;display:flex;justify-content:space-between;gap:10px}
-.as button.on{background:#EDEBE6;color:#101010}
-.as i{font-style:normal;opacity:.6}
-.ar{display:flex;gap:4px}
-.ar>span{display:flex;gap:4px}
-.ar>span button{padding:8px 10px}
-.am{padding:16px 20px 60px;display:flex;flex-direction:column;gap:16px;min-width:0}
-.am h3{margin:0;font-size:20px;font-weight:500}
-.fr{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.fr label{display:flex;flex-direction:column;gap:4px;color:#A8A4A0;font-size:12px}
-.fr label.w{grid-column:1/-1}
-.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.dz{display:flex;align-items:center;justify-content:center;text-align:center;padding:26px 16px;border:2px dashed #4A4A4A;border-radius:10px;color:#A8A4A0;cursor:pointer}
-.dz.over{border-color:#EDEBE6;color:#EDEBE6}
-.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
-.tl{display:flex;flex-direction:column;gap:6px;background:#181818;border:1px solid #2A2A2A;border-radius:8px;padding:6px}
-.tl.drag{opacity:.4}
-.tl.cov{border-color:#EDEBE6}
-.tl img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:4px;background:#222;display:block;cursor:grab}
-.tl .tb{display:flex;gap:4px;flex-wrap:wrap}
-.tl .tb button{padding:6px 8px;min-height:34px;font-size:13px}
-.tl input,.tl select{min-height:34px;padding:5px 8px;font-size:13px}
-.tl small{color:#A8A4A0}
-.lgn{max-width:380px;margin:60px auto;padding:0 20px;display:flex;flex-direction:column;gap:12px}
+#prep{position:fixed;inset:0;z-index:40;background:#101010;color:#EDEBE6;display:none;flex-direction:column;font-family:'Inter Tight',system-ui,sans-serif;font-weight:400;font-size:14px;letter-spacing:0;overflow:auto}
+#prep.on{display:flex}
+#prep button,#prep select,#prep input{font:inherit;letter-spacing:0;color:inherit}
+#prep button{background:#232323;border:1px solid #3A3A3A;border-radius:6px;padding:9px 14px;min-height:40px;cursor:pointer;text-align:left}
+#prep button:hover:not(:disabled){border-color:#8A8A8A}
+#prep button:disabled{opacity:.35;cursor:default}
+#prep button.pri{background:#EDEBE6;color:#101010;border-color:#EDEBE6;font-weight:500}
+#prep input,#prep select{background:#181818;border:1px solid #3A3A3A;border-radius:6px;padding:8px 10px;min-height:38px;box-sizing:border-box;width:100%}
+#prep .ph{display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid #2A2A2A;position:sticky;top:0;background:#101010;z-index:1}
+#prep .ph b{font-weight:600;font-size:16px;margin-right:auto}
+#prep .pw{max-width:980px;width:100%;margin:0 auto;padding:20px 16px 80px;display:flex;flex-direction:column;gap:18px;box-sizing:border-box}
+#prep h3{margin:0;font-size:17px;font-weight:500}
+#prep p{margin:0;color:#A8A4A0;line-height:1.5}
+#prep .st{display:flex;flex-direction:column;gap:8px;padding:14px;border:1px solid #2A2A2A;border-radius:10px}
+#prep .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+#prep .ok{color:#8FD694}
+#prep table{width:100%;border-collapse:collapse}
+#prep th{font-weight:400;color:#A8A4A0;text-align:left;font-size:12px;padding:4px 6px}
+#prep td{padding:4px 6px;vertical-align:middle}
+#prep td.n{white-space:nowrap;color:#A8A4A0;font-size:13px}
+#plog{max-height:220px;overflow:auto;color:#A8A4A0;font-size:13px;border:1px solid #2A2A2A;border-radius:8px;padding:8px 12px}
+#plog div{padding:2px 0}
+#plog .err{color:#FF8A80}
+#pbar{height:6px;background:#232323;border-radius:3px;overflow:hidden}
+#pbar i{display:block;height:100%;width:0;background:#EDEBE6;transition:width .2s}
+@media (max-width:700px){#prep table,#prep tbody,#prep tr,#prep td{display:block}#prep thead{display:none}#prep tr{border:1px solid #2A2A2A;border-radius:8px;padding:8px;margin-bottom:8px}}
 </style>
-<div id="adm" role="dialog" aria-modal="true" aria-label="Administración">
-  <div id="adh"><b>Admin</b><span id="adst"></span><button id="adout">Salir</button><button id="adx">Cerrar</button></div>
-  <div id="adlog" aria-live="polite"></div>
-  <div id="adb"></div>
+<div id="prep" role="dialog" aria-modal="true" aria-label="Preparar fotos">
+  <div class="ph"><b>Preparar fotos</b><button id="prx">Tancar</button></div>
+  <div class="pw" id="pb"></div>
 </div>
 
 <script>
 /* ------------------------------------------------------------------ Configuración */
-const SB='https://rizrbzzwqazfzhsrozpj.supabase.co';
-const KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJpenJienp3cWF6Znpoc3JvenBqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTc5MzgyNTcsImV4cCI6MjExMzUxNDI1N30.sz2Ujl3dkExVM6FX0te08Xwb3grDeEdKmfOZ0IVRrvU';
-const PUB=SB+'/storage/v1/object/public/fotos/';
 const SIZE_LARGE=2200,SIZE_THUMB=900;           // lado largo en píxeles de la versión grande y de la miniatura
-const Q_LARGE=.9,Q_THUMB=.82;                   // calidad de compresión
+const Q_LARGE=.88,Q_THUMB=.8;                   // calidad de compresión
 
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -176,52 +156,40 @@ const pad2=n=>String(n).padStart(2,'0');
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 const smooth=t=>{t=clamp(t,0,1);return t*t*(3-2*t)};
 
-/* ------------------------------------------------------------------ Datos */
-let auth=null;
-try{auth=JSON.parse(localStorage.getItem('ga-auth')||'null')}catch(e){}
+/* ------------------------------------------------------------------ Datos: todo sale de fotos.json (lo genera el modo #preparar) */
 const S={albums:[],photos:{},also:{},state:'load'};   // state: load | ok | error
 let AL={};                                            // álbum por id
-
-function hdr(extra){return Object.assign({apikey:KEY,Authorization:'Bearer '+(auth?auth.access_token:KEY)},extra||{})}
-async function getAll(t,q){
-  let out=[],off=0;
-  for(;;){
-    const r=await fetch(SB+'/rest/v1/'+t+'?'+q+'&limit=1000&offset='+off,{headers:hdr()});
-    if(!r.ok)throw new Error(t+' '+r.status);
-    const a=await r.json();out=out.concat(a);if(a.length<1000)return out;off+=1000;
-  }
-}
 async function loadData(){
   try{
-    const [albums,photos,links]=await Promise.all([getAll('albums','select=*&order=position'),getAll('photos','select=*&order=created_at'),getAll('album_photos','select=*&order=position')]);
-    buildModel(albums,photos,links);S.state='ok';
+    const r=await fetch('fotos.json',{cache:'no-cache'});
+    if(r.status===404){buildModel({albums:[],photos:{}});S.state='ok';return}
+    if(!r.ok)throw new Error('fotos.json '+r.status);
+    buildModel(await r.json());S.state='ok';
   }catch(e){console.error(e);S.state='error'}
 }
-function buildModel(albums,photos,links){
-  S.photos={};photos.forEach(p=>S.photos[p.id]=p);
-  const by={};links.forEach(l=>{if(S.photos[l.photo_id])(by[l.album_id]=by[l.album_id]||[]).push(l)});
-  albums.sort((a,b)=>a.position-b.position||String(a.created_at).localeCompare(b.created_at));
+function buildModel(m){
+  S.photos={};Object.keys(m.photos||{}).forEach(id=>{S.photos[id]=Object.assign({id:id},m.photos[id])});
   S.also={};let s=0;
-  S.albums=albums.map(a=>{
-    const ids=(by[a.id]||[]).sort((x,y)=>x.position-y.position).map(l=>l.photo_id);
-    let cov=ids;if(a.cover_photo_id&&ids.includes(a.cover_photo_id))cov=[a.cover_photo_id].concat(ids.filter(i=>i!==a.cover_photo_id));
+  S.albums=(m.albums||[]).map(a=>Object.assign({},a,{ids:(a.photos||[]).filter(id=>S.photos[id])})).filter(a=>a.ids.length).map(a=>{
+    const ids=a.ids;let cov=ids;
+    if(a.cover&&ids.includes(a.cover))cov=[a.cover].concat(ids.filter(i=>i!==a.cover));
     ids.forEach(id=>(S.also[id]=S.also[id]||[]).push(a.id));
-    if(a.kind==='serie')s++;
-    return Object.assign({},a,{ids,cov:cov.slice(0,3),num:s,kick:(a.kind==='diario'?'Diario':'Serie '+pad2(s))+(a.kicker?' · '+a.kicker:'')});
+    if(a.kind!=='diario')s++;
+    return Object.assign({},a,{cov:cov.slice(0,3),kick:(a.kind==='diario'?'Diario':'Serie '+pad2(s))+(a.kicker?' · '+a.kicker:'')});
   });
   AL={};S.albums.forEach(a=>AL[a.id]=a);
 }
-const large=p=>PUB+p.path_large,thumb=p=>PUB+p.path_thumb;
+const large=p=>p.l,thumb=p=>p.t;
 
 /* ------------------------------------------------------------------ Lienzo: se genera a partir de los álbumes */
 let K=[],L=[],KT=[],CH=[],CHAPTER={},N=2;
 const F={k:.045,dip:.22,max:.3,dwell:.22,seg:1.25};
 const CELL_X=2100,CELL_Y=1700,IW=1330;
 function islandPos(i){const col=i%2,row=i>>1;return[1000+col*CELL_X+(row%2?-300:0),-700+row*CELL_Y+col*450]}
-function fitBox(p,mw,mh){const r=(p.width||3)/(p.height||4),w=Math.min(mw,mh*r);return{w:w,h:w/r}}
+function fitBox(p,mw,mh){const r=(p.w||3)/(p.h||4),w=Math.min(mw,mh*r);return{w:w,h:w/r}}
 
 function layout(){
-  const msg={load:'Cargando…',error:'No se han podido cargar los álbumes',ok:S.albums.length?'Desliza ↓ para viajar':'Aún no hay álbumes · entra en Admin para crear el primero'}[S.state];
+  const msg={load:'Cargando…',error:'No se han podido cargar los álbumes',ok:S.albums.length?'Desliza ↓ para viajar':'Aún no hay álbumes'}[S.state];
   let h='<div class="it m" style="left:-450px;top:-290px">Fotografía · portafolio</div>'+
     '<h1 class="t it" style="--b:230px;left:-450px;top:-230px">Guillem<br><span style="margin-left:.55em">Aparici</span></h1>'+
     '<div class="it m" style="left:-450px;top:250px">'+esc(msg)+'</div>';
@@ -343,8 +311,6 @@ function buildMenu(){
   s.innerHTML='Estilo<span>'+themeName()+'</span>';
   s.onclick=()=>{setTheme(document.body.dataset.theme==='sala'?'suizo':'sala');buildMenu()};
   menu.appendChild(s);
-  const a=document.createElement('button');a.setAttribute('role','menuitem');a.innerHTML='Admin<span>'+(auth?'●':'')+'</span>';
-  a.onclick=()=>{toggle(false);openAdmin()};menu.appendChild(a);
 }
 function setTheme(t){document.body.dataset.theme=t;try{localStorage.setItem('ga-theme',t)}catch(e){}
   bgS='';gS='';last=-1;if(lock)applyBg(lock)}
@@ -361,7 +327,7 @@ function openAlbum(id,from){
   grid.innerHTML='';
   A.ids.forEach((pid,n)=>{
     const p=S.photos[pid],b=document.createElement('button');b.setAttribute('aria-label','Ver foto '+pad(n+1));
-    b.innerHTML='<img src="'+thumb(p)+'" alt="'+esc(p.title||('Foto '+pad(n+1)))+'" loading="lazy" style="aspect-ratio:'+(p.width||3)+'/'+(p.height||4)+'"><span>'+pad(n+1)+(p.title?' · '+esc(p.title):'')+'</span>';
+    b.innerHTML='<img src="'+thumb(p)+'" alt="'+esc(p.title||('Foto '+pad(n+1)))+'" loading="lazy" style="aspect-ratio:'+(p.w||3)+'/'+(p.h||4)+'"><span>'+pad(n+1)+(p.title?' · '+esc(p.title):'')+'</span>';
     b.onclick=()=>openLb(n);grid.appendChild(b);
   });
   const rc=(from||world).getBoundingClientRect();
@@ -392,7 +358,7 @@ world.addEventListener('click',e=>{const el=e.target.closest('[data-open]');if(e
 $('aback').onclick=closeAlbum;$('lbx').onclick=closeLb;
 $('lbp').onclick=()=>showLb(lb_i-1);$('lbf').onclick=()=>showLb(lb_i+1);
 addEventListener('keydown',e=>{
-  if(adm.classList.contains('on')){if(e.key==='Escape'&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName))closeAdmin();return}
+  if(prep.classList.contains('on')){if(e.key==='Escape'&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName))closePrep();return}
   if(lb.classList.contains('on')){
     if(e.key==='Escape')closeLb();else if(e.key==='ArrowLeft')showLb(lb_i-1);else if(e.key==='ArrowRight')showLb(lb_i+1);
   }else if(album.classList.contains('on')){if(e.key==='Escape')closeAlbum()}
@@ -402,53 +368,39 @@ let sx=null;
 $('lbi').addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
 $('lbi').addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>50)showLb(lb_i+(dx<0?1:-1))});
 
-/* ------------------------------------------------------------------ Recarga del lienzo tras cambios */
-function rebuild(){
-  const pos=last>=0?cur/Math.max(1,N-1):0;
-  layout();buildMenu();size();loadTints();
-  if(lock&&!AL[lock]){closeAlbum()}
-  cur=pos*(N-1);last=-1;
-}
-async function refresh(){await loadData();rebuild()}
 
-/* ------------------------------------------------------------------ Administración */
-const adm=$('adm'),adb=$('adb'),adlog=$('adlog');
-const AD={view:'lib',pick:false};
-function log(msg,err){while(adlog.children.length>=6)adlog.removeChild(adlog.firstChild);const d=document.createElement('div');d.textContent=msg;if(err)d.className='err';adlog.appendChild(d);adlog.scrollTop=1e9;return d}
-function saveAuth(a){auth=a;try{if(a)localStorage.setItem('ga-auth',JSON.stringify(a));else localStorage.removeItem('ga-auth')}catch(e){}}
-async function login(email,pass){
-  const r=await fetch(SB+'/auth/v1/token?grant_type=password',{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({email:email,password:pass})});
-  const j=await r.json();if(!r.ok)throw new Error(j.error_description||j.msg||'No se ha podido entrar');
-  saveAuth({access_token:j.access_token,refresh_token:j.refresh_token});
-}
-async function refreshAuth(){
-  if(!auth)return false;
-  const r=await fetch(SB+'/auth/v1/token?grant_type=refresh_token',{method:'POST',headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({refresh_token:auth.refresh_token})});
-  if(!r.ok){saveAuth(null);return false}
-  const j=await r.json();saveAuth({access_token:j.access_token,refresh_token:j.refresh_token});return true;
-}
-async function af(url,opt){
-  opt=opt||{};
-  const go=()=>fetch(url,Object.assign({},opt,{headers:hdr(opt.headers)}));
-  let r=await go();
-  if(r.status===401&&await refreshAuth())r=await go();
-  if(r.status===401){saveAuth(null);admRender();throw new Error('La sesión ha caducado: vuelve a entrar')}
-  return r;
-}
-async function db(method,path,body,prefer){
-  const r=await af(SB+'/rest/v1/'+path,{method:method,headers:{'Content-Type':'application/json',Prefer:prefer||'return=representation'},body:body===undefined?undefined:JSON.stringify(body)});
-  if(!r.ok)throw new Error((await r.text()).slice(0,200));
-  return r.status===204?null:r.json();
-}
-async function rmFiles(paths){
-  if(!paths.length)return;
-  await af(SB+'/storage/v1/object/fotos',{method:'DELETE',headers:{'Content-Type':'application/json'},body:JSON.stringify({prefixes:paths})});
-}
+/* ------------------------------------------------------------------ Recarga del lienzo */
+function rebuild(){layout();buildMenu();size();loadTints();last=-1}
 
-/* Proceso de la foto en el navegador: versión grande + miniatura + datos EXIF */
+/* ------------------------------------------------------------------ Preparar: reduce las fotos de una carpeta del ordenador y escribe fotos/ + fotos.json en la carpeta del repositorio */
+const prep=$('prep'),pb=$('pb');
+const PR={src:null,dst:null,albums:[],man:{albums:[],photos:{}},busy:false,scanned:false,logs:[]};
+const IMG_RE=/\.(jpe?g|png|webp|avif|gif|heic|heif)$/i;
+const nat=(a,b)=>a.localeCompare(b,undefined,{numeric:true,sensitivity:'base'});
+const slug=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'album';
+function cyrb(str){let h1=0xdeadbeef,h2=0x41c6ce57;for(let i=0;i<str.length;i++){const c=str.charCodeAt(i);h1=Math.imul(h1^c,2654435761);h2=Math.imul(h2^c,1597334677)}
+  h1=Math.imul(h1^(h1>>>16),2246822507)^Math.imul(h2^(h2>>>13),3266489909);h2=Math.imul(h2^(h2>>>16),2246822507)^Math.imul(h1^(h1>>>13),3266489909);
+  return (4294967296*(2097151&h2)+(h1>>>0)).toString(36)}
+const phid=key=>'f'+cyrb(key);
+
+function idb(){return new Promise((ok,ko)=>{const r=indexedDB.open('ga-prep',1);r.onupgradeneeded=()=>r.result.createObjectStore('h');r.onsuccess=()=>ok(r.result);r.onerror=()=>ko(r.error)})}
+async function hGet(k){try{const d=await idb();return await new Promise(ok=>{const q=d.transaction('h').objectStore('h').get(k);q.onsuccess=()=>ok(q.result||null);q.onerror=()=>ok(null)})}catch(e){return null}}
+async function hPut(k,v){try{const d=await idb();await new Promise(ok=>{const t=d.transaction('h','readwrite');t.objectStore('h').put(v,k);t.oncomplete=ok;t.onerror=ok})}catch(e){}}
+async function perm(h,mode){if(!h)return false;try{const o={mode:mode};if(await h.queryPermission(o)==='granted')return true;return await h.requestPermission(o)==='granted'}catch(e){return false}}
+function plog(msg,err){PR.logs.push([msg,!!err]);if(PR.logs.length>400)PR.logs.shift();const l=$('plog');if(l){const d=document.createElement('div');d.textContent=msg;if(err)d.className='err';l.appendChild(d);l.scrollTop=1e9}}
+function pprog(n,t){const b=$('pbar');if(b)b.firstElementChild.style.width=(t?n/t*100:0)+'%'}
+
+async function exists(dir,name){try{await dir.getFileHandle(name);return true}catch(e){return false}}
+async function readManifest(){
+  try{const fh=await PR.dst.getFileHandle('fotos.json');const m=JSON.parse(await(await fh.getFile()).text());return{albums:m.albums||[],photos:m.photos||{}}}
+  catch(e){return{albums:[],photos:{}}}
+}
+async function writeFile(dir,name,data){const fh=await dir.getFileHandle(name,{create:true});const w=await fh.createWritable();await w.write(data);await w.close()}
+
+/* Procesado de cada foto: versión grande + miniatura + datos EXIF */
 async function decode(file){
   if(window.createImageBitmap){try{return await createImageBitmap(file,{imageOrientation:'from-image'})}catch(e){}}
-  return new Promise((ok,ko)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>ok(im);im.onerror=()=>ko(new Error('Formato no compatible'));im.src=u});
+  return new Promise((ok,ko)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>ok(im);im.onerror=()=>ko(new Error('formato no compatible'));im.src=u});
 }
 function scaleTo(src,sw,sh,maxSide){
   const k=Math.min(1,maxSide/Math.max(sw,sh)),w=Math.max(1,Math.round(sw*k)),h=Math.max(1,Math.round(sh*k));
@@ -488,193 +440,137 @@ function parseTiff(v,b){
     }
   }
   const a={},x={};ifd(g32(b+4),a);if(a[0x8769])ifd(a[0x8769],x);
-  const r={};
-  const make=a[0x010F]||'',model=a[0x0110]||'';
-  r.camera=(model&&model.toLowerCase().indexOf(make.split(' ')[0].toLowerCase())===0?model:(make+' '+model)).trim()||null;
-  r.lens=x[0xA434]||null;
+  const r={},make=a[0x010F]||'',model=a[0x0110]||'';
+  const cam=(model&&model.toLowerCase().indexOf(make.split(' ')[0].toLowerCase())===0?model:(make+' '+model)).trim();
+  if(cam)r.camera=cam;
+  if(x[0xA434])r.lens=x[0xA434];
   const fl=x[0x920A],fn=x[0x829D];
-  r.focal=fl?(Math.round(fl)+' mm'+(fn?' · f/'+(Math.round(fn*10)/10):'')):(fn?'f/'+(Math.round(fn*10)/10):null);
-  const t=x[0x829A];r.shutter=t?(t<1?'1/'+Math.round(1/t)+' s':(Math.round(t*10)/10)+' s'):null;
-  r.iso=x[0x8827]?'ISO '+x[0x8827]:null;
-  const d=x[0x9003];if(d&&/^\d{4}:\d\d:\d\d \d\d:\d\d:\d\d/.test(d))r.taken_at=d.slice(0,10).replace(/:/g,'-')+'T'+d.slice(11,19);
+  const foc=fl?(Math.round(fl)+' mm'+(fn?' · f/'+(Math.round(fn*10)/10):'')):(fn?'f/'+(Math.round(fn*10)/10):'');
+  if(foc)r.focal=foc;
+  const t=x[0x829A];if(t)r.shutter=t<1?'1/'+Math.round(1/t)+' s':(Math.round(t*10)/10)+' s';
+  if(x[0x8827])r.iso='ISO '+x[0x8827];
+  const d=x[0x9003];if(d&&/^\d{4}:\d\d:\d\d \d\d:\d\d:\d\d/.test(d))r.taken=d.slice(0,10).replace(/:/g,'-')+'T'+d.slice(11,19);
   return r;
 }
-async function putFile(path,blob){
-  const r=await af(SB+'/storage/v1/object/fotos/'+path,{method:'POST',headers:{'Content-Type':blob.type,'cache-control':'max-age=31536000'},body:blob});
-  if(!r.ok)throw new Error('Subida fallida ('+r.status+')');
-}
-async function uploadOne(file,albumIds){
+async function processFile(id,file,fotos){
   const ex=await readExif(file),img=await decode(file);
   const sw=img.width||img.naturalWidth,sh=img.height||img.naturalHeight;
   const cl=scaleTo(img,sw,sh,SIZE_LARGE),ct=scaleTo(img,sw,sh,SIZE_THUMB);
   if(img.close)img.close();
   const bl=await toBlob(cl,Q_LARGE),bt=await toBlob(ct,Q_THUMB);
-  const id=crypto.randomUUID(),ext=b=>b.type==='image/webp'?'webp':'jpg';
-  const pl=id+'-l.'+ext(bl),pt=id+'-t.'+ext(bt);
-  await putFile(pl,bl);
-  try{
-    await putFile(pt,bt);
-    const row=Object.assign({id:id,path_large:pl,path_thumb:pt,width:cl.width,height:cl.height},ex);
-    await db('POST','photos',row,'return=minimal');
-    for(const aid of albumIds){
-      const a=AL[aid],pos=a?a.ids.length:0;
-      await db('POST','album_photos',{album_id:aid,photo_id:id,position:pos+(uploadOne.n[aid]=(uploadOne.n[aid]||0)+1)-1},'return=minimal');
-    }
-  }catch(e){await rmFiles([pl,pt]).catch(()=>{});throw e}
-  return {size:bl.size};
-}
-uploadOne.n={};
-async function uploadFiles(files,albumIds){
-  files=Array.from(files).filter(f=>/^image\//.test(f.type)||/\.(jpe?g|png|webp|heic|heif)$/i.test(f.name));
-  if(!files.length){log('No hay imágenes en la selección',1);return}
-  uploadOne.n={};
-  let ok=0,i=0;
-  const worker=async()=>{
-    while(i<files.length){
-      const f=files[i++],row=log('Subiendo '+f.name+'…');
-      try{const r=await uploadOne(f,albumIds);ok++;row.textContent='✓ '+f.name+' ('+Math.round(r.size/1024)+' KB)'}
-      catch(e){row.textContent='✗ '+f.name+': '+e.message;row.className='err'}
-    }
-  };
-  await Promise.all([worker(),worker()]);
-  log('Subida terminada: '+ok+' de '+files.length);
-  await refresh();admRender();
+  const ext=b=>b.type==='image/webp'?'webp':'jpg',nl=id+'-l.'+ext(bl),nt=id+'-t.'+ext(bt);
+  await writeFile(fotos,nl,bl);await writeFile(fotos,nt,bt);
+  return Object.assign({l:'fotos/'+nl,t:'fotos/'+nt,w:cl.width,h:cl.height},ex,{kb:Math.round(bl.size/1024)});
 }
 
-/* Operaciones sobre álbumes y fotos */
-const slug=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'album';
-async function newAlbum(){
-  const title='Álbum nuevo',pos=S.albums.length?Math.max.apply(null,S.albums.map(a=>a.position))+1:0;
-  const r=await db('POST','albums',{slug:slug(title)+'-'+Math.random().toString(36).slice(2,7),kind:'serie',title:title,position:pos});
-  await refresh();AD.view=r[0].id;admRender();
+/* Pasos del preparador */
+async function pick(which){
+  try{const h=await showDirectoryPicker({mode:which==='dst'?'readwrite':'read',id:'ga-'+which});PR[which]=h;PR.scanned=false;hPut(which,h);prRender()}
+  catch(e){if(e.name!=='AbortError')plog(e.message,1)}
 }
-async function moveAlbum(id,dir){
-  const i=S.albums.findIndex(a=>a.id===id),j=i+dir;if(j<0||j>=S.albums.length)return;
-  const arr=S.albums.slice();arr.splice(j,0,arr.splice(i,1)[0]);
-  await Promise.all(arr.map((a,n)=>a.position===n?null:db('PATCH','albums?id=eq.'+a.id,{position:n},'return=minimal')));
-  await refresh();admRender();
-}
-async function saveOrder(aid,ids){
-  await db('POST','album_photos?on_conflict=album_id,photo_id',ids.map((pid,n)=>({album_id:aid,photo_id:pid,position:n})),'resolution=merge-duplicates,return=minimal');
-  await refresh();admRender();
-}
-async function addToAlbum(pid,aid){
-  const a=AL[aid];if(!a||a.ids.includes(pid))return;
-  await db('POST','album_photos',{album_id:aid,photo_id:pid,position:a.ids.length},'return=minimal');
-  await refresh();admRender();
-}
-async function deletePhoto(pid){
-  const p=S.photos[pid];if(!p)return;
-  await db('DELETE','album_photos?photo_id=eq.'+pid,undefined,'return=minimal');
-  await db('DELETE','photos?id=eq.'+pid,undefined,'return=minimal');
-  await rmFiles([p.path_large,p.path_thumb]).catch(()=>{});
-  await refresh();admRender();
-}
-
-function admRender(){
-  $('adst').textContent=auth?'':'';
-  $('adout').style.display=auth?'':'none';
-  if(!auth){
-    adb.style.display='block';
-    adb.innerHTML='<form class="lgn" id="lgf"><h3 style="margin:0;font-weight:500">Entrar</h3><input type="email" id="lge" placeholder="Correo" autocomplete="username" required><input type="password" id="lgp" placeholder="Contraseña" autocomplete="current-password" required><button class="pri" type="submit">Entrar</button></form>';
-    return;
+async function scan(){
+  if(!await perm(PR.src,'read')||!await perm(PR.dst,'readwrite')){plog('Cal donar permís a les dues carpetes.',1);return}
+  PR.man=await readManifest();
+  const folders=[];
+  for await(const [name,h] of PR.src.entries()){if(h.kind==='directory'&&name[0]!=='.')folders.push([name,h])}
+  folders.sort((a,b)=>nat(a[0],b[0]));
+  const fotos=await PR.dst.getDirectoryHandle('fotos',{create:false}).catch(()=>null);
+  PR.albums=[];const used={};
+  for(const [name,h] of folders){
+    const files=[];
+    for await(const [fn,fh] of h.entries()){
+      if(fh.kind==='file'&&fn[0]!=='.'&&IMG_RE.test(fn)){const f=await fh.getFile();files.push({name:fn,file:f,id:phid(fn+'|'+f.size+'|'+f.lastModified)})}
+    }
+    if(!files.length)continue;
+    files.sort((a,b)=>nat(a.name,b.name));
+    const title=name.replace(/^\d+[\s._-]+/,'')||name;
+    let id=slug(title);if(used[id])id+='-'+(++used[id]);else used[id]=1;
+    const old=PR.man.albums.find(a=>a.id===id)||{};
+    for(const f of files){
+      const o=PR.man.photos[f.id];
+      f.done=!!(o&&fotos&&await exists(fotos,o.l.split('/').pop())&&await exists(fotos,o.t.split('/').pop()));
+    }
+    PR.albums.push({id,folder:name,title:old.title||title,kind:old.kind||'serie',kicker:old.kicker||'',subtitle:old.subtitle||'',files});
   }
-  adb.style.display='';
-  const side='<div class="as"><button data-act="view" data-v="lib" class="'+(AD.view==='lib'?'on':'')+'">Biblioteca <i>'+Object.keys(S.photos).length+'</i></button>'+
-    S.albums.map((a,i)=>'<div class="ar"><button data-act="view" data-v="'+a.id+'" class="'+(AD.view===a.id?'on':'')+'"><span>'+esc(a.title)+'</span><i>'+a.ids.length+'</i></button><span><button data-act="aup" data-id="'+a.id+'" aria-label="Subir" '+(i?'':'disabled')+'>↑</button><button data-act="adown" data-id="'+a.id+'" aria-label="Bajar" '+(i<S.albums.length-1?'':'disabled')+'>↓</button></span></div>').join('')+
-    '<button data-act="newalb" class="pri">+ Nuevo álbum</button></div>';
-  let main;
-  const dz=lbl=>'<label class="dz" id="dz">'+lbl+'<input type="file" id="adf" multiple accept="image/*" hidden></label>';
-  const albOpts=sel=>'<option value="">'+sel+'</option>'+S.albums.map(a=>'<option value="'+a.id+'">'+esc(a.title)+'</option>').join('');
-  if(AD.view==='lib'||!AL[AD.view]){
-    AD.view='lib';
-    const ids=Object.keys(S.photos).sort((a,b)=>String(S.photos[b].created_at).localeCompare(S.photos[a].created_at));
-    main='<div class="am"><h3>Biblioteca</h3>'+dz('Arrastra aquí las fotos o pulsa para elegirlas<br>(se guardan en la biblioteca; luego las añades a un álbum)')+
-      '<div class="pg">'+ids.map(id=>{const p=S.photos[id],n=(S.also[id]||[]).length;
-        return '<div class="tl"><img src="'+thumb(p)+'" alt="" loading="lazy"><small>'+(p.title?esc(p.title)+' · ':'')+(n?'en '+n+' álbum'+(n>1?'es':''):'sin álbum')+'</small><select data-act="addto" data-id="'+id+'">'+albOpts('Añadir a álbum…')+'</select><div class="tb"><button class="dgr" data-act="delph" data-id="'+id+'">Borrar foto</button></div></div>'}).join('')+'</div></div>';
-  }else{
-    const a=AL[AD.view];
-    const lib=Object.keys(S.photos).filter(id=>!a.ids.includes(id));
-    main='<div class="am"><h3>'+esc(a.title)+'</h3><div class="fr">'+
-      '<label class="w">Título<input id="f-title" value="'+esc(a.title)+'"></label>'+
-      '<label>Tipo<select id="f-kind"><option value="diario"'+(a.kind==='diario'?' selected':'')+'>Diario (viaje, salida…)</option><option value="serie"'+(a.kind==='serie'?' selected':'')+'>Serie creativa</option></select></label>'+
-      '<label>Etiqueta (opcional, p. ej. 01.2027)<input id="f-kicker" value="'+esc(a.kicker||'')+'"></label>'+
-      '<label class="w">Frase (opcional)<input id="f-sub" value="'+esc(a.subtitle||'')+'"></label></div>'+
-      '<div class="row"><button class="pri" data-act="savealb">Guardar datos</button><button data-act="pick">'+(AD.pick?'Ocultar biblioteca':'Añadir desde la biblioteca')+'</button><button class="dgr" data-act="delalb" style="margin-left:auto">Borrar álbum</button></div>'+
-      (AD.pick?'<div class="pg">'+(lib.length?lib.map(id=>'<button class="tl" data-act="addpick" data-id="'+id+'" style="padding:6px"><img src="'+thumb(S.photos[id])+'" alt="Añadir" loading="lazy"></button>').join(''):'<small>No quedan fotos en la biblioteca.</small>')+'</div>':'')+
-      dz('Arrastra aquí las fotos de este álbum o pulsa para elegirlas')+
-      '<small style="color:#A8A4A0">Arrastra las fotos para ordenarlas (o usa las flechas). La ★ marca la portada.</small>'+
-      '<div class="pg" id="phg">'+a.ids.map((id,n)=>{const p=S.photos[id],isCov=a.cover_photo_id===id||(!a.cover_photo_id&&n===0);
-        return '<div class="tl'+(isCov?' cov':'')+'" draggable="true" data-idx="'+n+'"><img src="'+thumb(p)+'" alt="" draggable="false"><input data-act="ptitle" data-id="'+id+'" value="'+esc(p.title||'')+'" placeholder="Título (opcional)">'+
-        '<div class="tb"><button data-act="pleft" data-idx="'+n+'" '+(n?'':'disabled')+' aria-label="Antes">←</button><button data-act="pright" data-idx="'+n+'" '+(n<a.ids.length-1?'':'disabled')+' aria-label="Después">→</button><button data-act="cover" data-id="'+id+'" aria-label="Portada">'+(isCov?'★':'☆')+'</button><button data-act="unlink" data-id="'+id+'">Quitar</button><button class="dgr" data-act="delph" data-id="'+id+'">Borrar</button></div></div>'}).join('')+'</div></div>';
-  }
-  adb.innerHTML=side+main;
+  PR.scanned=true;prRender();
+  plog('Trobats '+PR.albums.length+' àlbums.');
 }
-async function act(btn){
-  const a=btn.dataset.act,id=btn.dataset.id,alb=AL[AD.view];
+async function generate(){
+  if(PR.busy)return;
+  if(!await perm(PR.dst,'readwrite')){plog('Cal permís d\'escriptura a la carpeta del repositori.',1);return}
+  PR.busy=true;prRender();
+  const clean=$('pclean')&&$('pclean').checked;
   try{
-    if(a==='view'){AD.view=btn.dataset.v;AD.pick=false;admRender()}
-    else if(a==='newalb')await newAlbum();
-    else if(a==='aup')await moveAlbum(id,-1);
-    else if(a==='adown')await moveAlbum(id,1);
-    else if(a==='pick'){AD.pick=!AD.pick;admRender()}
-    else if(a==='addpick')await addToAlbum(id,AD.view);
-    else if(a==='savealb'){
-      await db('PATCH','albums?id=eq.'+AD.view,{title:$('f-title').value.trim()||'Sin título',kind:$('f-kind').value,kicker:$('f-kicker').value.trim()||null,subtitle:$('f-sub').value.trim()||null},'return=minimal');
-      log('Datos guardados');await refresh();admRender();
+    const fotos=await PR.dst.getDirectoryHandle('fotos',{create:true});
+    if(!await exists(PR.dst,'.nojekyll'))await writeFile(PR.dst,'.nojekyll','');
+    const photos={},seen=new Set(),todo=[];
+    PR.albums.forEach(a=>a.files.forEach(f=>{
+      if(seen.has(f.id))return;seen.add(f.id);
+      if(f.done)photos[f.id]=PR.man.photos[f.id];else todo.push(f);
+    }));
+    plog('Fotos noves per processar: '+todo.length+' (ja fetes: '+Object.keys(photos).length+').');
+    let n=0,i=0;pprog(0,todo.length);
+    const worker=async()=>{
+      while(i<todo.length){
+        const f=todo[i++],row=f.name;
+        try{const r=await processFile(f.id,f.file,fotos);photos[f.id]=r;plog('✓ '+row+' ('+r.kb+' KB)')}
+        catch(e){plog('✗ '+row+': '+e.message,1)}
+        pprog(++n,todo.length);
+      }
+    };
+    await Promise.all([worker(),worker()]);
+    Object.values(photos).forEach(p=>delete p.kb);
+    const albums=PR.albums.map(a=>{
+      const ids=[];a.files.forEach(f=>{if(photos[f.id]&&!ids.includes(f.id))ids.push(f.id)});
+      const cv=a.files.find(f=>/portada|cover/i.test(f.name)&&photos[f.id]);
+      const o={id:a.id,title:a.title.trim()||a.folder,kind:a.kind,photos:ids};
+      if(a.kicker.trim())o.kicker=a.kicker.trim();if(a.subtitle.trim())o.subtitle=a.subtitle.trim();if(cv)o.cover=cv.id;
+      return o;
+    }).filter(a=>a.photos.length);
+    await writeFile(PR.dst,'fotos.json',JSON.stringify({version:1,updated:new Date().toISOString(),albums:albums,photos:photos},null,1));
+    if(clean){
+      let rm=0;
+      for(const id in PR.man.photos){if(photos[id])continue;
+        for(const k of ['l','t']){try{await fotos.removeEntry(PR.man.photos[id][k].split('/').pop());rm++}catch(e){}}}
+      if(rm)plog('Esborrats '+rm+' fitxers de fotos que ja no són a les carpetes.');
     }
-    else if(a==='delalb'){
-      if(!confirm('¿Borrar el álbum «'+alb.title+'»? Las fotos se quedan en la biblioteca.'))return;
-      await db('DELETE','album_photos?album_id=eq.'+AD.view,undefined,'return=minimal');
-      await db('DELETE','albums?id=eq.'+AD.view,undefined,'return=minimal');
-      AD.view='lib';await refresh();admRender();
-    }
-    else if(a==='cover'){await db('PATCH','albums?id=eq.'+AD.view,{cover_photo_id:id},'return=minimal');await refresh();admRender()}
-    else if(a==='unlink'){await db('DELETE','album_photos?album_id=eq.'+AD.view+'&photo_id=eq.'+id,undefined,'return=minimal');await refresh();admRender()}
-    else if(a==='delph'){if(confirm('¿Borrar esta foto definitivamente (de todos los álbumes)?'))await deletePhoto(id)}
-    else if(a==='pleft'||a==='pright'){
-      const i=+btn.dataset.idx,j=i+(a==='pleft'?-1:1),ids=alb.ids.slice();ids.splice(j,0,ids.splice(i,1)[0]);await saveOrder(alb.id,ids);
-    }
-  }catch(e){log(e.message,1)}
+    plog('✔ Fet: '+albums.length+' àlbums, '+Object.keys(photos).length+' fotos. Ara puja els canvis amb GitHub Desktop (Commit i Push).');
+    PR.man={albums:albums,photos:photos};
+  }catch(e){plog('Error: '+e.message,1)}
+  PR.busy=false;await scan().catch(()=>{});
 }
-adb.addEventListener('click',e=>{const b=e.target.closest('button[data-act]');if(b)act(b)});
-adb.addEventListener('submit',async e=>{
-  if(e.target.id!=='lgf')return;e.preventDefault();
-  try{await login($('lge').value.trim(),$('lgp').value);log('Sesión iniciada');await refresh();admRender();buildMenu()}
-  catch(er){log(er.message,1)}
-});
-adb.addEventListener('change',async e=>{
-  const t=e.target;
-  try{
-    if(t.id==='adf'){const ids=AD.view==='lib'?[]:[AD.view];await uploadFiles(t.files,ids);t.value=''}
-    else if(t.dataset.act==='addto'&&t.value){await addToAlbum(t.dataset.id,t.value)}
-    else if(t.dataset.act==='ptitle'){await db('PATCH','photos?id=eq.'+t.dataset.id,{title:t.value.trim()||null},'return=minimal');S.photos[t.dataset.id].title=t.value.trim()||null;rebuildSoft()}
-  }catch(er){log(er.message,1)}
-});
-function rebuildSoft(){const pos=cur;layout();buildMenu();size();cur=pos;last=-1}
-let dragIdx=null;
-adb.addEventListener('dragstart',e=>{const t=e.target.closest('.tl[data-idx]');if(!t)return;dragIdx=+t.dataset.idx;t.classList.add('drag');e.dataTransfer.effectAllowed='move';try{e.dataTransfer.setData('text/plain','x')}catch(er){}});
-adb.addEventListener('dragend',e=>{dragIdx=null;document.querySelectorAll('.tl.drag').forEach(t=>t.classList.remove('drag'))});
-adb.addEventListener('dragover',e=>{if(e.target.closest('.dz')||e.target.closest('.tl[data-idx]'))e.preventDefault();const z=e.target.closest('.dz');if(z)z.classList.add('over')});
-adb.addEventListener('dragleave',e=>{const z=e.target.closest('.dz');if(z)z.classList.remove('over')});
-adb.addEventListener('drop',async e=>{
-  const z=e.target.closest('.dz'),t=e.target.closest('.tl[data-idx]');
-  if(z){e.preventDefault();z.classList.remove('over');if(e.dataTransfer.files&&e.dataTransfer.files.length)await uploadFiles(e.dataTransfer.files,AD.view==='lib'?[]:[AD.view]);return}
-  if(t&&dragIdx!==null){
-    e.preventDefault();const to=+t.dataset.idx,a=AL[AD.view];if(!a||to===dragIdx)return;
-    const ids=a.ids.slice();ids.splice(to,0,ids.splice(dragIdx,1)[0]);dragIdx=null;
-    try{await saveOrder(a.id,ids)}catch(er){log(er.message,1)}
-  }
-});
-function openAdmin(){adm.classList.add('on');document.body.style.overflow='hidden';admRender()}
-function closeAdmin(){adm.classList.remove('on');if(!album.classList.contains('on'))document.body.style.overflow='';adlog.innerHTML=''}
-$('adx').onclick=closeAdmin;
-$('adout').onclick=()=>{saveAuth(null);buildMenu();admRender()};
+async function prRender(){
+  if(!window.showDirectoryPicker){pb.innerHTML='<div class="st"><h3>Aquest navegador no ho permet</h3><p>El mode Preparar necessita Chrome o Edge en un ordinador. Obre aquesta mateixa adreça allà.</p></div>';return}
+  const ready=PR.src&&PR.dst;
+  const nNew=PR.albums.reduce((s,a)=>s+a.files.filter(f=>!f.done).length,0),nAll=PR.albums.reduce((s,a)=>s+a.files.length,0);
+  pb.innerHTML=
+   '<p>Tria la carpeta amb les fotos originals (una subcarpeta per àlbum) i la carpeta del repositori al teu ordinador. Les fotos es redueixen aquí mateix, sense pujar-les enlloc.</p>'+
+   '<div class="st"><h3>1 · Carpeta de fotos originals</h3><div class="row"><button data-p="src">'+(PR.src?'Canviar carpeta':'Triar carpeta…')+'</button>'+(PR.src?'<span class="ok">✓ '+esc(PR.src.name)+'</span>':'')+'</div></div>'+
+   '<div class="st"><h3>2 · Carpeta del repositori (fotografia-web)</h3><div class="row"><button data-p="dst">'+(PR.dst?'Canviar carpeta':'Triar carpeta…')+'</button>'+(PR.dst?'<span class="ok">✓ '+esc(PR.dst.name)+'</span>':'')+'</div><p>És la carpeta on hi ha l\'<code>index.html</code>, la que GitHub Desktop té clonada.</p></div>'+
+   '<div class="st"><h3>3 · Revisar</h3><div class="row"><button class="pri" data-p="scan" '+(ready&&!PR.busy?'':'disabled')+'>Analitzar carpetes</button>'+(PR.scanned?'<span class="ok">'+PR.albums.length+' àlbums · '+nAll+' fotos · '+nNew+' de noves</span>':'')+'</div>'+
+   (PR.scanned?(PR.albums.length?'<table><thead><tr><th>Carpeta</th><th>Títol</th><th>Tipus</th><th>Etiqueta (opc.)</th><th>Frase (opc.)</th></tr></thead><tbody>'+
+     PR.albums.map((a,i)=>'<tr><td class="n">'+esc(a.folder)+'<br>'+a.files.length+' fotos · '+a.files.filter(f=>!f.done).length+' noves</td><td><input data-f="title" data-i="'+i+'" value="'+esc(a.title)+'"></td><td><select data-f="kind" data-i="'+i+'"><option value="diario"'+(a.kind==='diario'?' selected':'')+'>Diari</option><option value="serie"'+(a.kind==='serie'?' selected':'')+'>Sèrie</option></select></td><td><input data-f="kicker" data-i="'+i+'" value="'+esc(a.kicker)+'" placeholder="01.2027"></td><td><input data-f="subtitle" data-i="'+i+'" value="'+esc(a.subtitle)+'"></td></tr>').join('')+'</tbody></table>'+
+     '<p>L\'ordre dels àlbums és l\'alfabètic de les carpetes (posa 01, 02… al davant per ordenar-los). Les fotos van pel nom del fitxer. Una foto amb «portada» al nom serà la portada.</p>':'<p>No he trobat subcarpetes amb fotos.</p>'):'')+'</div>'+
+   (PR.scanned&&PR.albums.length?'<div class="st"><h3>4 · Generar</h3><label class="row"><input type="checkbox" id="pclean" checked style="width:auto;min-height:0"> Esborrar del repositori les fotos que ja no són a les carpetes</label><div class="row"><button class="pri" data-p="gen" '+(PR.busy?'disabled':'')+'>'+(nNew?'Processar '+nNew+' fotos noves i desar':'Desar els canvis')+'</button></div><div id="pbar"><i></i></div></div>':'')+
+   '<div id="plog" aria-live="polite"></div>';
+  const l=$('plog');PR.logs.forEach(m=>{const d=document.createElement('div');d.textContent=m[0];if(m[1])d.className='err';l.appendChild(d)});l.scrollTop=1e9;
+}
+pb.addEventListener('click',e=>{const b=e.target.closest('button[data-p]');if(!b)return;const p=b.dataset.p;
+  if(p==='src'||p==='dst')pick(p);else if(p==='scan')scan().catch(er=>plog(er.message,1));else if(p==='gen')generate()});
+pb.addEventListener('input',e=>{const t=e.target;if(t.dataset.f){const a=PR.albums[+t.dataset.i];if(a)a[t.dataset.f]=t.value}});
+async function openPrep(){
+  prep.classList.add('on');document.body.style.overflow='hidden';
+  if(!PR.src)PR.src=await hGet('src');if(!PR.dst)PR.dst=await hGet('dst');
+  prRender();
+}
+function closePrep(){prep.classList.remove('on');if(!album.classList.contains('on'))document.body.style.overflow='';if(location.hash==='#preparar')history.replaceState(null,'',location.pathname+location.search)}
+$('prx').onclick=closePrep;
+addEventListener('hashchange',()=>{if(location.hash==='#preparar')openPrep()});
 
 /* ------------------------------------------------------------------ Arranque */
 addEventListener('resize',size);
 layout();buildMenu();size();loop();
-loadData().then(()=>{rebuild();if(location.hash==='#admin')openAdmin()});
+loadData().then(()=>{rebuild();if(location.hash==='#preparar')openPrep()});
 </script>
 </body>
 </html>
